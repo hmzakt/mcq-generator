@@ -1,0 +1,7 @@
+streamlit
+langchain
+transformers
+torch
+PyPDF2
+pandas
+python-dotenv
